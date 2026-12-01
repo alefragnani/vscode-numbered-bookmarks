@@ -15,6 +15,9 @@
         "virtualWorkspaces": true,
         "untrustedWorkspaces": {
             "supported": true
+        },
+        "agentsWindow": {
+            "supported": true
         }
     },
     "categories": [
